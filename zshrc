@@ -146,7 +146,7 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 
 # fnm - fast Node version manager
 eval "$(fnm env --use-on-cd --shell zsh)"  # Setup fnm + auto-switch Node per .node-version
-fnm use --install-if-missing  # Install missing version on terminal open
+[[ -f .node-version || -f .nvmrc ]] && fnm use --install-if-missing --silent-if-unchanged  # Install missing version on terminal open (only if cwd has a version file)
 
 
 
