@@ -118,7 +118,7 @@ files, saving to GitHub, and updating from it.
 
 | Command | Description                                         |
 | ------- | --------------------------------------------------- |
-| `ls`    | `eza` with a header, file types, and Git status     |
+| `ls`    | `eza` with a header, file types, and Git status; plain `ls` in Claude Code shells |
 | `bat`   | `cat` with syntax highlighting                      |
 | `mkcd`  | Makes a directory and moves into it                 |
 | `lsf`   | Lists files matching a pattern: `lsf ~/Downloads .pdf` |

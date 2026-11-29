@@ -63,7 +63,8 @@ setopt globDots    # Include dotfiles in tab completion
 # Aliases
 # ─────────────────────────────────────────────────────────────
 
-alias ls="eza -la --classify=always --header --git"       # Better ls with git status
+# Better ls with git status; agent shells (Claude Code sets CLAUDECODE) keep plain ls
+[[ -z "$CLAUDECODE" ]] && alias ls="eza -la --classify=always --header --git"
 alias bbd='node "$HOME/.dotfiles/scripts/update-brewfile.mjs"'
 alias pnpmup='echo "pnpm up -i --latest" && pnpm up -i --latest'
 alias fix_tower_ai='brew reinstall --cask --binaries codex && rehash && codex --version'
