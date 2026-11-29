@@ -33,7 +33,16 @@
 	},
 	"enabledPlugins": {
 		"sentry@claude-plugins-official": false,
-		"vercel-plugin@vercel-vercel-plugin": false
+		"vercel-plugin@vercel-vercel-plugin": false,
+		"1password@1password": true
+	},
+	"extraKnownMarketplaces": {
+		"1password": {
+			"source": {
+				"source": "github",
+				"repo": "1Password/1password-claude-plugin"
+			}
+		}
 	},
 	"spinnerTipsEnabled": false,
 	"effortLevel": "high",
