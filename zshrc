@@ -86,6 +86,7 @@ typeset -U path  # Deduplicate PATH entries
 path=(
 	$path
 	"/opt/homebrew/bin"
+	/opt/homebrew/lib/ruby/gems/*/bin(N[-1])  # Homebrew Ruby's gem executables (pod), newest Ruby
 	"/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
 )
 
