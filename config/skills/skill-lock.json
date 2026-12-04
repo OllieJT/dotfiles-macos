@@ -28,42 +28,6 @@
       "installedAt": "2026-03-06T16:52:29.122Z",
       "updatedAt": "2026-04-19T00:34:24.754Z"
     },
-    "fixing-metadata": {
-      "source": "ibelick/ui-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/ibelick/ui-skills.git",
-      "skillPath": "skills/fixing-metadata/SKILL.md",
-      "skillFolderHash": "2906fa056416dff36892d1ff17c37de3090625b6",
-      "installedAt": "2026-03-06T17:13:57.579Z",
-      "updatedAt": "2026-03-06T17:13:57.579Z"
-    },
-    "fixing-accessibility": {
-      "source": "ibelick/ui-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/ibelick/ui-skills.git",
-      "skillPath": "skills/fixing-accessibility/SKILL.md",
-      "skillFolderHash": "e825388bce62e4456ed3b2b899c9bc58f5873c5b",
-      "installedAt": "2026-03-06T17:14:04.346Z",
-      "updatedAt": "2026-03-06T17:14:04.346Z"
-    },
-    "fixing-motion-performance": {
-      "source": "ibelick/ui-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/ibelick/ui-skills.git",
-      "skillPath": "skills/fixing-motion-performance/SKILL.md",
-      "skillFolderHash": "76e5757bd2eb8ff38ff667eca9b665cbd707a386",
-      "installedAt": "2026-03-06T17:14:20.279Z",
-      "updatedAt": "2026-03-06T17:14:20.279Z"
-    },
-    "baseline-ui": {
-      "source": "ibelick/ui-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/ibelick/ui-skills.git",
-      "skillPath": "skills/baseline-ui/SKILL.md",
-      "skillFolderHash": "e7c069cfe930e7a5fe4d6fe3314d5daefd5b7ebb",
-      "installedAt": "2026-03-06T18:17:44.762Z",
-      "updatedAt": "2026-07-17T22:07:31.333Z"
-    },
     "frontend-design": {
       "source": "anthropics/skills",
       "sourceType": "github",
@@ -106,20 +70,22 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md",
-      "skillFolderHash": "39bd9cc130f7dfcc4e3ea0b3613f6ebed0d0ad2b",
+      "skillFolderHash": "587147dd230da299cc5e84971cb0a33f6676f8a6",
       "pluginName": "mattpocock-skills",
       "installedAt": "2026-04-30T18:10:57.596Z",
-      "updatedAt": "2026-10-28T17:56:56.180Z"
+      "updatedAt": "2026-12-01T02:46:34.850Z",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
     },
     "setup-matt-pocock-skills": {
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
-      "skillFolderHash": "b644b684781fd5baae57f6be000a180a4d4448d7",
+      "skillFolderHash": "edea9f8e67fbcf585ec0f84af6bc9b9f2eadd83f",
       "pluginName": "mattpocock-skills",
       "installedAt": "2026-04-30T18:10:57.597Z",
-      "updatedAt": "2026-10-28T17:56:56.182Z"
+      "updatedAt": "2026-12-01T02:46:34.918Z",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
     },
     "tdd": {
       "source": "mattpocock/skills",
@@ -156,40 +122,44 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/domain-modeling/SKILL.md",
-      "skillFolderHash": "ea30ee454ba264543dbe40737973b1a5afb9f0e6",
+      "skillFolderHash": "e6ad07cda2c7debcb9cdcf796d6101898b4eb158",
       "pluginName": "mattpocock-skills",
       "installedAt": "2026-07-17T22:21:51.493Z",
-      "updatedAt": "2026-10-28T17:56:56.176Z"
+      "updatedAt": "2026-12-01T02:46:34.962Z",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
     },
     "grilling": {
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/productivity/grilling/SKILL.md",
-      "skillFolderHash": "28aceb4c9567b985cb47f7db88cf23c9f33af8b8",
+      "skillFolderHash": "f551b6e0d219fdda0b6abf277f8f915b3127d1e9",
       "pluginName": "mattpocock-skills",
       "installedAt": "2026-07-17T22:21:51.496Z",
-      "updatedAt": "2026-10-28T17:56:56.179Z"
+      "updatedAt": "2026-12-01T02:46:34.999Z",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
     },
     "implement": {
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/implement/SKILL.md",
-      "skillFolderHash": "4804b466ab26c9b9d8d42917547db133d1f20a9f",
+      "skillFolderHash": "40ddffb52da65368e3377acaa3fbc7b5683dc304",
       "pluginName": "mattpocock-skills",
       "installedAt": "2026-07-17T22:21:51.498Z",
-      "updatedAt": "2026-10-28T17:56:56.180Z"
+      "updatedAt": "2026-12-01T02:46:35.037Z",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
     },
     "research": {
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/research/SKILL.md",
-      "skillFolderHash": "0a6796c5667e95ed2301ba7381c123b4acb2ae1a",
+      "skillFolderHash": "2f8f36af48796faed5c687c75bb650071631a984",
       "pluginName": "mattpocock-skills",
       "installedAt": "2026-07-17T22:21:51.500Z",
-      "updatedAt": "2026-10-28T17:56:56.182Z"
+      "updatedAt": "2026-12-01T02:46:35.078Z",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
     },
     "teach": {
       "source": "mattpocock/skills",
@@ -216,10 +186,11 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/to-tickets/SKILL.md",
-      "skillFolderHash": "2dee20ad722a31c04ededf9f2d83842473573045",
+      "skillFolderHash": "bf9012dd0781987ec693a52e3820f0dffc954824",
       "pluginName": "mattpocock-skills",
       "installedAt": "2026-07-17T22:21:51.504Z",
-      "updatedAt": "2026-10-28T17:56:56.184Z"
+      "updatedAt": "2026-12-01T02:46:35.116Z",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
     },
     "triage": {
       "source": "mattpocock/skills",
@@ -236,20 +207,22 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/wayfinder/SKILL.md",
-      "skillFolderHash": "32b0ce970b1394ede47116e1d3e07f9ccc87591f",
+      "skillFolderHash": "25da74eadc3e388b2f2a2cc716f3d44b2fb9dfe0",
       "pluginName": "mattpocock-skills",
       "installedAt": "2026-07-17T22:21:51.506Z",
-      "updatedAt": "2026-10-28T17:56:56.185Z"
+      "updatedAt": "2026-12-01T02:46:35.154Z",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
     },
     "codebase-design": {
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/codebase-design/SKILL.md",
-      "skillFolderHash": "07ba1cd60efc12d0d3a083005c1d9651cf15e39a",
+      "skillFolderHash": "4cbe1c131e1ea54109cb1e4e5f3c505810db6606",
       "pluginName": "mattpocock-skills",
       "installedAt": "2026-07-31T11:14:28.301Z",
-      "updatedAt": "2026-10-28T17:56:56.187Z"
+      "updatedAt": "2026-12-01T02:46:35.197Z",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
     },
     "diagnosing-bugs": {
       "source": "mattpocock/skills",
@@ -266,10 +239,11 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/code-review/SKILL.md",
-      "skillFolderHash": "fee7bb5fdddc069d58cbea09b2c36b5a859eac05",
+      "skillFolderHash": "a8ef561571acbb611de8ff19ba6da75b197c63a8",
       "pluginName": "mattpocock-skills",
       "installedAt": "2026-07-31T11:14:28.315Z",
-      "updatedAt": "2026-10-28T17:56:56.186Z"
+      "updatedAt": "2026-12-01T02:46:35.233Z",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
     },
     "setup-pre-commit": {
       "source": "mattpocock/skills",
@@ -315,9 +289,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/cursor/plugins.git",
       "skillPath": "pstack/skills/unslop/SKILL.md",
-      "skillFolderHash": "4e572dd70e5557f490e3991c52ea58f0dcee8936",
+      "skillFolderHash": "3319d5baa095167501a128703a008446dd099d0c",
       "installedAt": "2026-08-23T13:31:53.571Z",
-      "updatedAt": "2026-10-28T17:54:14.803Z"
+      "updatedAt": "2026-12-01T02:46:35.437Z",
+      "commit": "eb55343ae3a4756eb49fee9367d1e870992414b4"
     },
     "thermo-nuclear-code-quality-review": {
       "source": "cursor/plugins",
@@ -333,10 +308,11 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/implement-spec/SKILL.md",
-      "skillFolderHash": "0cfefc751d0cb64f0c948ffcb17e13b94e778f08",
+      "skillFolderHash": "407c196f5c88af53c71efc8f31ee37c02dbb12e7",
       "pluginName": "mattpocock-skills",
       "installedAt": "2026-10-06T18:47:02.289Z",
-      "updatedAt": "2026-10-28T17:56:56.180Z"
+      "updatedAt": "2026-12-01T02:46:35.271Z",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
     },
     "retro": {
       "source": "mattpocock/skills",
@@ -409,11 +385,11 @@
       "source": "figma/mcp-server-guide",
       "sourceType": "github",
       "sourceUrl": "https://github.com/figma/mcp-server-guide.git",
-      "commit": "43a06ff1738935ad5c3d9b0437b5373aaf45cdc3",
+      "commit": "b87e166152958ad0cac17c709db63c7cf0e40e56",
       "skillPath": "skills/figma-code-workflows/SKILL.md",
-      "skillFolderHash": "4727638758f53ffef530120cecb7ec77a6e81551",
+      "skillFolderHash": "23c5e05c75abb85319df84423ef3d4706f2e0e7c",
       "installedAt": "2026-11-19T14:30:26.586Z",
-      "updatedAt": "2026-11-19T14:30:26.586Z"
+      "updatedAt": "2026-12-01T02:46:35.470Z"
     },
     "figma-design-to-code": {
       "source": "figma/mcp-server-guide",
@@ -429,11 +405,11 @@
       "source": "figma/mcp-server-guide",
       "sourceType": "github",
       "sourceUrl": "https://github.com/figma/mcp-server-guide.git",
-      "commit": "43a06ff1738935ad5c3d9b0437b5373aaf45cdc3",
+      "commit": "b87e166152958ad0cac17c709db63c7cf0e40e56",
       "skillPath": "skills/figma-generate-design/SKILL.md",
-      "skillFolderHash": "f8050b4af0269bd7ef0916e67685af478d8d75fa",
+      "skillFolderHash": "9bfe316f0d153827e938c082a37488ea474e4978",
       "installedAt": "2026-11-19T14:30:26.588Z",
-      "updatedAt": "2026-11-19T14:30:26.588Z"
+      "updatedAt": "2026-12-01T02:46:35.509Z"
     },
     "figma-generate-diagram": {
       "source": "figma/mcp-server-guide",
@@ -449,11 +425,11 @@
       "source": "figma/mcp-server-guide",
       "sourceType": "github",
       "sourceUrl": "https://github.com/figma/mcp-server-guide.git",
-      "commit": "43a06ff1738935ad5c3d9b0437b5373aaf45cdc3",
+      "commit": "b87e166152958ad0cac17c709db63c7cf0e40e56",
       "skillPath": "skills/figma-generate-library/SKILL.md",
-      "skillFolderHash": "6327dfbb5f56d8265c69f7e03024ec65c3c55349",
+      "skillFolderHash": "0d1ae3311f256d188dec5ed6654cc66a271224b6",
       "installedAt": "2026-11-19T14:30:26.589Z",
-      "updatedAt": "2026-11-19T14:30:26.589Z"
+      "updatedAt": "2026-12-01T02:46:35.603Z"
     },
     "figma-generative-plugins": {
       "source": "figma/mcp-server-guide",
@@ -469,21 +445,21 @@
       "source": "figma/mcp-server-guide",
       "sourceType": "github",
       "sourceUrl": "https://github.com/figma/mcp-server-guide.git",
-      "commit": "43a06ff1738935ad5c3d9b0437b5373aaf45cdc3",
+      "commit": "b87e166152958ad0cac17c709db63c7cf0e40e56",
       "skillPath": "skills/figma-shaders/SKILL.md",
-      "skillFolderHash": "6cdf5210d22d243a8dfd82f2d86eb42cff2aad2e",
+      "skillFolderHash": "54fb65180c43c17418dc759c8547318f2ceff6f8",
       "installedAt": "2026-11-19T14:30:26.590Z",
-      "updatedAt": "2026-11-19T14:30:26.590Z"
+      "updatedAt": "2026-12-01T02:46:35.646Z"
     },
     "figma-implement-motion": {
       "source": "figma/mcp-server-guide",
       "sourceType": "github",
       "sourceUrl": "https://github.com/figma/mcp-server-guide.git",
-      "commit": "43a06ff1738935ad5c3d9b0437b5373aaf45cdc3",
+      "commit": "b87e166152958ad0cac17c709db63c7cf0e40e56",
       "skillPath": "skills/figma-implement-motion/SKILL.md",
-      "skillFolderHash": "7f16ad41a115a9e3879a774374908874d6f48b2a",
+      "skillFolderHash": "23c26c9f637fd0b94cfb109094ef7587b9911ad5",
       "installedAt": "2026-11-19T14:30:26.590Z",
-      "updatedAt": "2026-11-19T14:30:26.590Z"
+      "updatedAt": "2026-12-01T02:46:35.702Z"
     },
     "plotter": {
       "source": "pasqualevitiello/plotter",
@@ -494,6 +470,16 @@
       "skillFolderHash": "ad515b19f66d5ed9080ff9674712e149dd5dd0ce",
       "installedAt": "2026-11-21T04:27:19.816Z",
       "updatedAt": "2026-11-21T04:27:19.816Z"
+    },
+    "t3-workflows": {
+      "source": "pingdotgg/t3code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/pingdotgg/t3code.git",
+      "commit": "ec29fb35d5a76fc244cd50553575b4a25f83fd0e",
+      "skillPath": "skills/t3-workflows/SKILL.md",
+      "skillFolderHash": "0600212f47bb54bc8f58e30c8459da68345698f7",
+      "installedAt": "2026-12-01T02:44:56.115Z",
+      "updatedAt": "2026-12-01T02:44:56.115Z"
     }
   },
   "lastSelectedAgents": [
